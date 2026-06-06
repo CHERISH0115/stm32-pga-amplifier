@@ -1,0 +1,24 @@
+# Keil 编译产物
+main/Objects/
+main/Listings/
+main/DebugConfig/
+*.o
+*.d
+*.crf
+*.lst
+*.bak
+*.axf
+*.hex
+*.htm
+
+# Keil 用户配置
+*.uvguix.*
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 压缩包
+*.zip
+*.rar
+*.7z
